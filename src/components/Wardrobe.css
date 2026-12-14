@@ -53,3 +53,50 @@
     transform: scale(1);
   }
 }
+
+
+
+
+.add-item-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 20px auto 35px;
+  padding: 20px;
+  background: #f8efff;
+  border: 2px solid #d5b5e5;
+  border-radius: 16px;
+}
+
+.add-item-form input,
+.add-item-form select {
+  padding: 12px;
+  border: 1px solid #c49ad8;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.add-item-form button {
+  padding: 12px;
+  background: #a675c5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.upload-preview {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.clothing-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+}
